@@ -35,3 +35,23 @@ Three time-marching schemes are implemented:
 - Radial divisions: Nr = 20
 - Angular divisions: Nθ = 40
 - Radial
+
+## Results
+
+### Surface Temperature Distribution
+
+The plot shows the variation of surface temperature
+with angular position at different time instants
+for asymmetric convective cooling conditions.
+
+![Surface Temperature Distribution](SurfaceTemperature.png)
+
+
+### Evolution of Surface Temperature Difference
+
+The surface temperature difference (ΔT) decreases with time,
+indicating that the circumferential temperature distribution
+becomes more uniform as the cylinder approaches steady state.
+The dashed line represents the 5°C criterion.
+
+![Surface Temperature Difference](DecayOfSurfaceTemperature.png)
